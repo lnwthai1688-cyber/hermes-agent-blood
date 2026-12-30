@@ -1,0 +1,10 @@
+Package {
+    name: "hermes_agent_blood"
+    version: "0.1.0"
+    entry: "hermes_agent_blood.main"
+}
+
+
+
+
+
